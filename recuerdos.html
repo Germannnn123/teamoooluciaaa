@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recuerdos</title>
+  <style>
+    body {
+      background-color: #ff4d4d;
+      font-family: 'Poppins', sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      text-align: center;
+      color: white;
+      font-size: 2.5em;
+      margin-top: 30px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .recuerdo {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 40px auto;
+      padding: 20px;
+      background-color: #ffecec;
+      width: 80%;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .recuerdo:nth-child(even) {
+      flex-direction: row-reverse;
+    }
+
+    .recuerdo img {
+      width: 250px;
+      height: auto;
+      border-radius: 15px;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .recuerdo img:hover {
+      transform: scale(1.05);
+    }
+
+    .texto {
+      width: 65%;
+    }
+
+    .fecha {
+      font-weight: bold;
+      color: #d63333;
+      margin-bottom: 10px;
+      text-align: center;
+      font-size: 2em;
+    }
+
+    p {
+      font-size: 1.1em;
+      line-height: 1.5;
+      text-align: justify;
+      background-color: #fff6f6;
+      padding: 10px 15px;
+      border-radius: 10px;
+    }
+
+    .volver {
+      display: block;
+      width: 180px;
+      margin: 40px auto;
+      text-align: center;
+      background-color: #fff;
+      color: #d63333;
+      text-decoration: none;
+      padding: 12px 20px;
+      border-radius: 25px;
+      font-weight: bold;
+      transition: 0.3s;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    }
+
+    .volver:hover {
+      background-color: #d63333;
+      color: white;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💛 NUSETROS RECUERDOS 💛</h1>
+
+  <div class="recuerdo">
+    <a href="RECUERDO_UNO.jpg" target="_blank">
+      <img src="RECUERDO_UNO.jpg" alt="Recuerdo Uno">
+    </a>
+    <div class="texto">
+      <div class="fecha">08/08/25</div>
+      <p>Cuando jugamos al UNO, pasábamos horas riéndonos y quejándonos de los bots mientras hacíamos retos sin parar. Fue una de las primeras veces que sentí lo bien que nos entendíamos.</p>
+    </div>
+  </div>
+
+  <div class="recuerdo">
+    <a href="RECUERDO_GATITO.jpg" target="_blank">
+      <img src="RECUERDO_GATITO.jpg" alt="Recuerdo Gatito">
+    </a>
+    <div class="texto">
+      <div class="fecha">16/08/25</div>
+      <p>Cuando te envié el sticker del gatito sin querer y no podíamos parar de reírnos. Desde ese día ese sticker se volvió una de nuestras bromas favoritas.</p>
+    </div>
+  </div>
+
+  <div class="recuerdo">
+    <a href="RECUERDO_NOVIOS.jpg" target="_blank">
+      <img src="RECUERDO_NOVIOS.jpg" alt="Recuerdo Novios">
+    </a>
+    <div class="texto">
+      <div class="fecha">27/08/25</div>
+      <p>El día más bonito: cuando te pedí que fueras mi novia y dijiste que sí. Fue un momento que guardaré siempre, y aunque ahora no lo seamos, espero que solo sea algo temporal.</p>
+    </div>
+  </div>
+
+  <div class="recuerdo">
+    <a href="RECUERDO_RACHA.jpg" target="_blank">
+      <img src="RECUERDO_RACHA.jpg" alt="Recuerdo Racha">
+    </a>
+    <div class="texto">
+      <div class="fecha">08/09/25</div>
+      <p>Cuando empezamos nuestra racha en TikTok y decidimos cuidar a Lucía Jr. después de horas discutiendo por su nombre.</p>
+    </div>
+  </div>
+
+  <div class="recuerdo">
+    <a href="RECUERDO_ROBLOX.png" target="_blank">
+      <img src="RECUERDO_ROBLOX.png" alt="Recuerdo Roblox">
+    </a>
+    <div class="texto">
+      <div class="fecha">09/09/25</div>
+      <p>Cuando me dijiste que jugabas a Roblox y decidí instalármelo solo para jugar contigo, porque me encanta pasar tiempo contigo sin importar el juego.</p>
+    </div>
+  </div>
+
+  <div class="recuerdo">
+    <a href="RECUERDO_MINECRAFT.jpg" target="_blank">
+      <img src="RECUERDO_MINECRAFT.jpg" alt="Recuerdo Minecraft">
+    </a>
+    <div class="texto">
+      <div class="fecha">07/10/25</div>
+      <p>Cuando jugamos a Minecraft y me pediste que te hiciera una foto con tu loro porque te parecía mono.</p>
+    </div>
+  </div>
+
+  <a href="index.html" class="volver">Volver al inicio</a>
+
+</body>
+</html>
